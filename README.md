@@ -14,12 +14,12 @@ x install next-ai-draw-io
 
 ## Code insight
 
-Total: **131,955** lines of code across **504** files in the top 5 languages.
+Total: **132,033** lines of code across **505** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | TypeScript | 73,835 | 8,531 | 5,184 | 329 |
-| Json | 26,928 | 0 | 0 | 24 |
+| Json | 27,006 | 0 | 0 | 25 |
 | Tsx | 25,683 | 2,132 | 1,322 | 123 |
 | JavaScript | 3,940 | 447 | 198 | 24 |
 | Css | 714 | 58 | 45 | 4 |
@@ -38,22 +38,22 @@ Total: **131,955** lines of code across **504** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 37,510 · **Forks**: 3,866 · **Open issues**: 362 · **Contributors**: 72
+- **Stars**: 37,520 · **Forks**: 3,848 · **Open issues**: 362 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 581 · **Open PRs**: 9 · **Closed issues**: 344 · **Open issues**: 18 · **Commits**: 940
+- **Releases**: 21 · **Merged PRs**: 582 · **Open PRs**: 9 · **Closed issues**: 344 · **Open issues**: 18 · **Commits**: 941
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 23 | 2 | 5 | 5 | 58 |
-| last60d | 2026-10-12 | 2 | 79 | 2 | 15 | 6 | 144 |
-| 90d | 2026-09-12 | 3 | 118 | 2 | 21 | 8 | 190 |
-| last180d | 2026-06-14 | 3 | 145 | 7 | 43 | 10 | 218 |
-| 360d | 2025-12-16 | 17 | 426 | 9 | 242 | 17 | 550 |
-| last720d | 2024-12-21 | 21 | 581 | 9 | 344 | 18 | 940 |
+| 30d | 2026-11-12 | 1 | 22 | 2 | 5 | 5 | 59 |
+| last60d | 2026-10-13 | 2 | 80 | 2 | 15 | 6 | 145 |
+| 90d | 2026-09-13 | 3 | 119 | 2 | 21 | 8 | 191 |
+| last180d | 2026-06-15 | 3 | 145 | 7 | 43 | 10 | 219 |
+| 360d | 2025-12-17 | 17 | 422 | 9 | 236 | 16 | 551 |
+| last720d | 2024-12-22 | 21 | 582 | 9 | 344 | 18 | 941 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for next-ai-draw-io lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:21:49Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:24:07Z._
