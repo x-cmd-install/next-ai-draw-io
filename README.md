@@ -38,22 +38,22 @@ Total: **132,033** lines of code across **505** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 37,573 · **Forks**: 3,828 · **Open issues**: 362 · **Contributors**: 71
+- **Stars**: 37,599 · **Forks**: 3,831 · **Open issues**: 362 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 581 · **Open PRs**: 11 · **Closed issues**: 343 · **Open issues**: 19 · **Commits**: 941
+- **Releases**: 21 · **Merged PRs**: 581 · **Open PRs**: 13 · **Closed issues**: 343 · **Open issues**: 19 · **Commits**: 941
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 19 | 4 | 4 | 6 | 20 |
-| last60d | 2026-10-16 | 2 | 66 | 4 | 12 | 7 | 110 |
-| 90d | 2026-09-16 | 3 | 118 | 4 | 19 | 9 | 190 |
-| last180d | 2026-06-18 | 3 | 144 | 9 | 41 | 11 | 217 |
-| 360d | 2025-12-20 | 16 | 409 | 11 | 220 | 16 | 495 |
-| last720d | 2024-12-25 | 21 | 581 | 11 | 343 | 19 | 941 |
+| 30d | 2026-11-16 | 1 | 19 | 6 | 2 | 6 | 20 |
+| last60d | 2026-10-17 | 2 | 53 | 6 | 12 | 7 | 110 |
+| 90d | 2026-09-17 | 3 | 118 | 6 | 19 | 9 | 190 |
+| last180d | 2026-06-19 | 3 | 144 | 11 | 41 | 11 | 217 |
+| 360d | 2025-12-21 | 15 | 405 | 13 | 219 | 16 | 495 |
+| last720d | 2024-12-26 | 21 | 581 | 13 | 343 | 19 | 941 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for next-ai-draw-io lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:52:54Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T16:18:50Z._
