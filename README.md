@@ -14,11 +14,11 @@ x install next-ai-draw-io
 
 ## Code insight
 
-Total: **132,988** lines of code across **509** files in the top 5 languages.
+Total: **133,043** lines of code across **509** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 74,150 | 8,604 | 5,224 | 333 |
+| TypeScript | 74,205 | 8,603 | 5,228 | 333 |
 | Json | 27,570 | 0 | 0 | 25 |
 | Tsx | 25,718 | 2,133 | 1,323 | 123 |
 | JavaScript | 3,956 | 451 | 200 | 24 |
@@ -32,52 +32,52 @@ Total: **132,988** lines of code across **509** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.5.2` (2026-11-28)
+- **Latest**: `v0.5.3` (2026-12-27)
 - **Last commit**: 2026-12-27
 - **Assets in release**: 19
 
 ## Popularity
 
-- **Stars**: 37,721 · **Forks**: 3,807 · **Open issues**: 366 · **Contributors**: 77
+- **Stars**: 37,737 · **Forks**: 3,806 · **Open issues**: 366 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 21 · **Merged PRs**: 594 · **Open PRs**: 16 · **Closed issues**: 343 · **Open issues**: 23 · **Commits**: 953
+- **Releases**: 22 · **Merged PRs**: 597 · **Open PRs**: 8 · **Closed issues**: 344 · **Open issues**: 22 · **Commits**: 956
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 30 | 8 | 1 | 10 | 24 |
-| last60d | 2026-10-28 | 2 | 61 | 9 | 8 | 11 | 102 |
-| 90d | 2026-09-28 | 3 | 130 | 9 | 17 | 13 | 201 |
-| last180d | 2026-06-30 | 3 | 155 | 14 | 37 | 15 | 227 |
-| 360d | 2026-01-01 | 12 | 328 | 15 | 180 | 19 | 424 |
-| last720d | 2025-01-06 | 21 | 594 | 16 | 343 | 23 | 953 |
+| 30d | 2026-11-28 | 2 | 26 | 2 | 2 | 9 | 27 |
+| last60d | 2026-10-29 | 3 | 64 | 3 | 7 | 10 | 105 |
+| 90d | 2026-09-29 | 4 | 133 | 3 | 18 | 12 | 204 |
+| last180d | 2026-07-01 | 4 | 157 | 7 | 38 | 14 | 230 |
+| 360d | 2026-01-02 | 12 | 330 | 8 | 178 | 18 | 427 |
+| last720d | 2025-01-07 | 22 | 597 | 8 | 344 | 22 | 956 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [latest-linux-arm64.yml](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/latest-linux-arm64.yml) | 720 B | `native/linux/arm64` |
-| [latest-linux.yml](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/latest-linux.yml) | 707 B | `other` |
-| [latest-mac.yml](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/latest-mac.yml) | 839 B | `other` |
-| [next-ai-draw-io-0.5.2.aarch64.rpm](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io-0.5.2.aarch64.rpm) | 118.2 MiB | `runtime/rpm/aarch64` |
-| [next-ai-draw-io-0.5.2.x86_64.rpm](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io-0.5.2.x86_64.rpm) | 122.7 MiB | `runtime/rpm/x86_64` |
-| [next-ai-draw-io_0.5.2_amd64.deb](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io_0.5.2_amd64.deb) | 151.3 MiB | `runtime/deb/amd64` |
-| [next-ai-draw-io_0.5.2_arm64.deb](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/next-ai-draw-io_0.5.2_arm64.deb) | 146.2 MiB | `runtime/deb/arm64` |
-| [Next-AI-Draw.io-0.5.2-arm64-mac.zip](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2-arm64-mac.zip) | 179.0 MiB | `other` |
-| [Next-AI-Draw.io-0.5.2-arm64.AppImage](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2-arm64.AppImage) | 185.7 MiB | `other` |
-| [Next-AI-Draw.io-0.5.2-arm64.dmg](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2-arm64.dmg) | 180.9 MiB | `other` |
-| [Next-AI-Draw.io-0.5.2-arm64.dmg.blockmap](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2-arm64.dmg.blockmap) | 194.1 KiB | `other` |
-| [Next-AI-Draw.io-0.5.2-mac.zip](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2-mac.zip) | 185.5 MiB | `other` |
-| [Next-AI-Draw.io-0.5.2.AppImage](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2.AppImage) | 184.6 MiB | `other` |
-| [Next-AI-Draw.io-0.5.2.dmg](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2.dmg) | 187.4 MiB | `other` |
-| [Next-AI-Draw.io-0.5.2.dmg.blockmap](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next-AI-Draw.io-0.5.2.dmg.blockmap) | 202.3 KiB | `other` |
-| [Next.AI.Draw.io-0.5.2-arm64-mac.zip.blockmap](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next.AI.Draw.io-0.5.2-arm64-mac.zip.blockmap) | 191.4 KiB | `other` |
-| [Next.AI.Draw.io-0.5.2-mac.zip.blockmap](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next.AI.Draw.io-0.5.2-mac.zip.blockmap) | 197.0 KiB | `other` |
-| [Next.AI.Draw.io.0.5.2.exe](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next.AI.Draw.io.0.5.2.exe) | 262.3 MiB | `other` |
-| [Next.AI.Draw.io.Setup.0.5.2.exe](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.2/Next.AI.Draw.io.Setup.0.5.2.exe) | 333.9 MiB | `other` |
+| [latest-linux-arm64.yml](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/latest-linux-arm64.yml) | 720 B | `native/linux/arm64` |
+| [latest-linux.yml](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/latest-linux.yml) | 707 B | `other` |
+| [latest-mac.yml](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/latest-mac.yml) | 839 B | `other` |
+| [next-ai-draw-io-0.5.3.aarch64.rpm](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/next-ai-draw-io-0.5.3.aarch64.rpm) | 118.1 MiB | `runtime/rpm/aarch64` |
+| [next-ai-draw-io-0.5.3.x86_64.rpm](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/next-ai-draw-io-0.5.3.x86_64.rpm) | 123.3 MiB | `runtime/rpm/x86_64` |
+| [next-ai-draw-io_0.5.3_amd64.deb](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/next-ai-draw-io_0.5.3_amd64.deb) | 150.6 MiB | `runtime/deb/amd64` |
+| [next-ai-draw-io_0.5.3_arm64.deb](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/next-ai-draw-io_0.5.3_arm64.deb) | 145.7 MiB | `runtime/deb/arm64` |
+| [Next-AI-Draw.io-0.5.3-arm64-mac.zip](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3-arm64-mac.zip) | 176.0 MiB | `other` |
+| [Next-AI-Draw.io-0.5.3-arm64.AppImage](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3-arm64.AppImage) | 184.7 MiB | `other` |
+| [Next-AI-Draw.io-0.5.3-arm64.dmg](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3-arm64.dmg) | 177.9 MiB | `other` |
+| [Next-AI-Draw.io-0.5.3-arm64.dmg.blockmap](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3-arm64.dmg.blockmap) | 192.2 KiB | `other` |
+| [Next-AI-Draw.io-0.5.3-mac.zip](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3-mac.zip) | 182.9 MiB | `other` |
+| [Next-AI-Draw.io-0.5.3.AppImage](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3.AppImage) | 183.6 MiB | `other` |
+| [Next-AI-Draw.io-0.5.3.dmg](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3.dmg) | 184.9 MiB | `other` |
+| [Next-AI-Draw.io-0.5.3.dmg.blockmap](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next-AI-Draw.io-0.5.3.dmg.blockmap) | 198.7 KiB | `other` |
+| [Next.AI.Draw.io-0.5.3-arm64-mac.zip.blockmap](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next.AI.Draw.io-0.5.3-arm64-mac.zip.blockmap) | 188.0 KiB | `other` |
+| [Next.AI.Draw.io-0.5.3-mac.zip.blockmap](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next.AI.Draw.io-0.5.3-mac.zip.blockmap) | 194.6 KiB | `other` |
+| [Next.AI.Draw.io.0.5.3.exe](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next.AI.Draw.io.0.5.3.exe) | 261.8 MiB | `other` |
+| [Next.AI.Draw.io.Setup.0.5.3.exe](https://github.com/DayuanJiang/next-ai-draw-io/releases/download/v0.5.3/Next.AI.Draw.io.Setup.0.5.3.exe) | 329.5 MiB | `other` |
 
 ## Improve this data
 
@@ -88,4 +88,4 @@ Install metadata for next-ai-draw-io lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:55:15Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:50:32Z._
