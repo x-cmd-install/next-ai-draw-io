@@ -1,0 +1,160 @@
+about:
+  description: "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code."
+  license: Apache-2.0
+  homepage: https://next-ai-drawio.jiang.jp/
+  head: 739d8b0
+  archived: false
+  latestVersion: "v0.5.3"
+  latestRelease: "v0.5.3"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:35:34Z
+timeline:
+  created: 2025-03-23
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-27
+  lastRelease: 2026-12-27
+  lastPrerelease: 
+popularity:
+  star: 37808
+  watcher: 120
+  fork: 3816
+  release: 22
+  contributor: 79
+  pullRequest: 722
+  issue: 366
+language:
+  TypeScript: 4695014
+  JavaScript: 173450
+  CSS: 26336
+  Python: 21608
+  HTML: 8250
+  Dockerfile: 2248
+totalBytes: 4926906
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 25
+    openPR: 22
+    closedIssue: 2
+    openIssue: 9
+    commit: 29
+  last60d:
+    since: 2026-11-03
+    release: 2
+    mergedPR: 48
+    openPR: 23
+    closedIssue: 7
+    openIssue: 9
+    commit: 107
+  last90d:
+    since: 2026-10-04
+    release: 4
+    mergedPR: 132
+    openPR: 23
+    closedIssue: 18
+    openIssue: 11
+    commit: 206
+  last180d:
+    since: 2026-07-06
+    release: 4
+    mergedPR: 157
+    openPR: 27
+    closedIssue: 35
+    openIssue: 13
+    commit: 232
+  last360d:
+    since: 2026-01-07
+    release: 11
+    mergedPR: 309
+    openPR: 28
+    closedIssue: 172
+    openIssue: 17
+    commit: 429
+  last720d:
+    since: 2025-01-12
+    release: 22
+    mergedPR: 599
+    openPR: 28
+    closedIssue: 345
+    openIssue: 21
+    commit: 958
+total:
+  release: 22
+  mergedPR: 599
+  openPR: 28
+  closedIssue: 345
+  openIssue: 21
+  commit: 958
+---
+path: /home/runner/.x-repo/github.com/DayuanJiang/next-ai-draw-io
+collectedAt: 2027-01-02T07:35:37Z
+loc:
+  TypeScript:
+    code: 74205
+    comments: 8603
+    blanks: 5228
+    files: 333
+  Json:
+    code: 27575
+    comments: 0
+    blanks: 0
+    files: 25
+  Tsx:
+    code: 25718
+    comments: 2133
+    blanks: 1323
+    files: 123
+  JavaScript:
+    code: 3956
+    comments: 451
+    blanks: 200
+    files: 24
+  Css:
+    code: 739
+    comments: 65
+    blanks: 46
+    files: 4
+  Python:
+    code: 522
+    comments: 11
+    blanks: 25
+    files: 1
+  Yaml:
+    code: 112
+    comments: 31
+    blanks: 13
+    files: 3
+  Html:
+    code: 110
+    comments: 0
+    blanks: 0
+    files: 2
+  Svg:
+    code: 76
+    comments: 8
+    blanks: 0
+    files: 37
+  Dockerfile:
+    code: 35
+    comments: 20
+    blanks: 22
+    files: 1
+  Markdown:
+    code: 0
+    comments: 8342
+    blanks: 2628
+    files: 97
+  Text:
+    code: 0
+    comments: 92
+    blanks: 15
+    files: 3
+total:
+  code: 133988
+  comments: 19801
+  blanks: 9516
+  files: 653
+---
+
+---
